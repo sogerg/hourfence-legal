@@ -184,7 +184,7 @@
   function ajouterJours(cle, n) {
     var p = cle.split("-");
     var d = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2] + n));
-    return d.toISOString().slice(0, 10);
+    return d.toISOString().slice(0, 10); // audit-ok: calcul de date civile tout en UTC, aucun « aujourd'hui »
   }
 
   function afficher(r, lang) {
