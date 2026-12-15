@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Hourfence — statement check</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bandeau">
+  <div class="marque">Hourfence</div>
+  <select id="langue" aria-label="Language">
+    <option value="en">English</option>
+    <option value="ja">日本語</option>
+    <option value="ko">한국어</option>
+    <option value="de">Deutsch</option>
+  </select>
+</header>
+<main>
+  <noscript><p class="carte avert">This page checks the statement in your browser and needs JavaScript. Nothing is sent to any server.</p></noscript>
+  <p id="avertissement" class="carte avert"></p>
+  <section id="resultat" class="carte"></section>
+  <section id="detail" class="carte cache"></section>
+  <p id="pied" class="pied"></p>
+</main>
+<script src="verif.js"></script>
+</body>
+</html>
